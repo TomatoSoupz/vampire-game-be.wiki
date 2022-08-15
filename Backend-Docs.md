@@ -4,10 +4,12 @@
 - User can only join one active game at a time.
 
 # Entities
+- All entities should have `createdAt` & `updatedAt` fields
 
 ## Game
 - id: string
 - name: string
+- pin: number
 - admin: string (User)
 - users: string[] (User)
 - doctor: string (User)
@@ -23,7 +25,7 @@
 
 ## DayTurn
 - id: string
-- votes: {[key: string]: string} (User -> User)
+- votes: { [key: string]: string } (User -> User)
 - kill: string (User)
 
 ## NightTurn
